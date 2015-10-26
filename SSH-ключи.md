@@ -3,5 +3,6 @@
 1. Необходимо выполнить ВСЕ как написано тут [В справке гитхаба](https://help.github.com/articles/generating-ssh-keys/)
 2. Необходимо взять адрес SSH URL репозитория ![Копирование адреса SSH](http://i.imgur.com/6keyvF0.jpg)
 3. Необходимо использовать <br>
-`git remote add origin git@github.com:zurgss/Progress.git <br>
+`git remote add origin git@github.com:zurgss/Progress.git
+
 git push -u origin master`
