@@ -1,1 +1,7 @@
-Welcome to the test wiki!
+# Для того чтобы использовать SSH ключи и авторизацию
+
+1. Необходимо выполнить ВСЕ как написано тут [В справке гитхаба](https://help.github.com/articles/generating-ssh-keys/)
+2. Необходимо взять адрес SSH URL репозитория ![Копирование адреса SSH](http://prntscr.com/8vi127)
+3. Необходимо использовать
+> git remote add origin git@github.com:zurgss/Progress.git <br>
+> git push -u origin master
